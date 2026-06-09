@@ -3,55 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Mon Portfolio Créatif</title>
 </head>
 <body>
 
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#about">À propos</a></li>
-                <li><a href="#work">Travail</a></li>
-                <li><a href="#cv">Mon CV</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <header class="header-main">
+        <nav class="nav-container">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">À propos</a></li>
+                <li class="nav-item"><a href="#work" class="nav-link">Travail</a></li>
+                <li class="nav-item"><a href="#cv" class="nav-link">Mon CV</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section id="accueil">
-            <h1>Bienvenue dans mon univers numérique</h1>
+    <main class="main-content">
+        <section id="accueil" class="section-portfolio">
+            <h1 class="hero-title">Bienvenue dans mon univers numérique</h1>
             <p>Découvrez mes compétences, mes projets et mon parcours.</p>
-            <article>
+            <article class="media-container">
                 <h3>Présentation vidéo</h3>
-                <video src="sources/terrain.mp4" controls width="400">
-                    Votre navigateur ne supporte pas la lecture de vidéos HTML5. Voici un <a href="sources/">lien vers la vidéo</a> à la place.
+                <video src="sources/terrain.mp4" controls class="video-player">
+                    Votre navigateur ne supporte pas la lecture de vidéos HTML5. Voici un <a href="sources/terrain.mp4">lien vers la vidéo</a> à la place.
                 </video>
             </article>
         </section>
 
-        <hr>
-
-        <section id="about">
-            <h2>À propos de moi</h2>
+        <section id="about" class="section-portfolio">
+            <h2 class="section-title">À propos de moi</h2>
             <p>Passionné par le développement web et la création d'expériences numériques immersives. J'aime transformer des idées complexes en lignes de code simples et élégantes.</p>
             
             <h3>Mes outils préférés</h3>
-            <ul>
+            <ul class="skills-list">
                 <li>HTML5 / CSS3 / JavaScript</li>
                 <li>Git & GitHub pour le versioning</li>
                 <li>Conception d'interfaces responsives</li>
             </ul>
         </section>
 
-        <hr>
-
-        <section id="work">
-            <h2>Mon Travail & Projets</h2>
+        <section id="work" class="section-portfolio">
+            <h2 class="section-title">Mon Travail & Projets</h2>
             <p>Voici un aperçu des récents projets sur lesquels j'ai travaillé :</p>
             
-            <table border="1">
+            <table class="work-table">
                 <thead>
                     <tr>
                         <th>Nom du Projet</th>
@@ -62,12 +59,13 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Plateforme Éducative</td>
+                        <td><strong>Plateforme Éducative</strong></td>
                         <td>HTML, CSS, PHP</td>
                         <td>Développeur Backend</td>
-                        <td><a href="#work">Voir les détails</a></td> </tr>
+                        <td><a href="#work">Voir les détails</a></td>
+                    </tr>
                     <tr>
-                        <td>E-commerce Local</td>
+                        <td><strong>E-commerce Local</strong></td>
                         <td>JavaScript, SQL</td>
                         <td>Intégrateur SQL</td>
                         <td><a href="#work">Voir les détails</a></td>
@@ -76,81 +74,67 @@
             </table>
         </section>
 
-        <hr>
-
-        <section id="cv">
-            <h2>Mon Curriculum Vitae</h2>
+        <section id="cv" class="section-portfolio">
+            <h2 class="section-title">Mon Curriculum Vitae</h2>
             <p>Téléchargez ou consultez mon parcours académique et professionnel.</p>
             
             <article>
                 <h3>Expériences Marquantes</h3>
-                <ol>
-                    <li>
-                        <strong>Apprenti Développeur</strong> - Gomycode (2026)
+                <ol class="cv-list">
+                    <li class="cv-item">
+                        <strong>Apprenti Développeur</strong> - <span class="cv-institution">Gomycode</span> (2026)
                         <p>Apprentissage intensif des technologies web modernes et gestion de projets de bout en bout.</p>
                     </li>
-                    <li>
+                    <li class="cv-item">
                         <strong>Créateur de Contenu Audio</strong> (Podcast Tech)
-                        <br>
-                        <audio src="sources/sourate-kawthar.mp3" controls>
-                            Votre navigateur ne supporte pas l'élément audio.
-                        </audio>
+                        <div class="media-container">
+                            <audio src="sources/Coran-Francais-Sourate-108.mp3" controls class="audio-player">
+                                Votre navigateur ne supporte pas l'élément audio.
+                            </audio>
+                        </div>
                     </li>
                 </ol>
             </article>
         </section>
 
-        <hr>
-
-        <section id="contact">
-            <h2>Me Contacter</h2>
+        <section id="contact" class="section-portfolio">
+            <h2 class="section-title">Me Contacter</h2>
             <p>Une idée de projet, une opportunité d'alternance ou juste envie de saluer ? Écrivez-moi !</p>
             
-            <form action="#" method="POST">
-                <div>
-                    <label for="nom">Nom complet :</label>
-                    <input type="text" id="nom" name="nom" required placeholder="Votre nom...">
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="nom" class="form-label">Nom complet :</label>
+                    <input type="text" id="nom" name="nom" class="form-input" required placeholder="Votre nom...">
                 </div>
                 
-                <br>
-                
-                <div>
-                    <label for="email">Adresse Email :</label>
-                    <input type="email" id="email" name="email" required placeholder="nom@exemple.com">
+                <div class="form-group">
+                    <label for="email" class="form-label">Adresse Email :</label>
+                    <input type="email" id="email" name="email" class="form-input" required placeholder="nom@exemple.com">
                 </div>
                 
-                <br>
-                
-                <div>
-                    <label for="sujet">Sujet :</label>
-                    <select id="sujet" name="sujet">
+                <div class="form-group">
+                    <label for="sujet" class="form-label">Sujet :</label>
+                    <select id="sujet" name="sujet" class="form-select">
                         <option value="collaboration">Collaboration sur un projet</option>
                         <option value="recrutement">Opportunité d'emploi / Stage</option>
                         <option value="autre">Autre demande</option>
                     </select>
                 </div>
                 
-                <br>
-                
-                <div>
-                    <label for="message">Votre Message :</label>
-                    <br>
-                    <textarea id="message" name="message" rows="5" cols="40" required placeholder="Écrivez votre message ici..."></textarea>
+                <div class="form-group">
+                    <label for="message" class="form-label">Votre Message :</label>
+                    <textarea id="message" name="message" class="form-textarea" rows="5" required placeholder="Écrivez votre message ici..."></textarea>
                 </div>
                 
-                <br>
-                
-                <div>
-                    <button type="submit">Envoyer le message</button>
-                    <button type="reset">Réinitialiser</button>
+                <div class="form-actions">
+                    <button type="reset" class="btn btn-secondary">Réinitialiser</button>
+                    <button type="submit" class="btn btn-primary">Envoyer le message</button>
                 </div>
             </form>
         </section>
     </main>
 
-    <hr>
-
-    <footer>
+    <footer class="footer-main">
         <p>&copy; 2026 - Conçu avec créativité par Mohamed SOW. Tous droits réservés.</p>
     </footer>
 
