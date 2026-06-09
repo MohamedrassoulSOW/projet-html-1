@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio Créatif</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#work">Travail</a></li>
+                <li><a href="#cv">Mon CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h1>Bienvenue dans mon univers numérique</h1>
+            <p>Découvrez mes compétences, mes projets et mon parcours.</p>
+            <article>
+                <h3>Présentation vidéo</h3>
+                <video src="sources/terrain.mp4" controls width="400">
+                    Votre navigateur ne supporte pas la lecture de vidéos HTML5. Voici un <a href="sources/">lien vers la vidéo</a> à la place.
+                </video>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="about">
+            <h2>À propos de moi</h2>
+            <p>Passionné par le développement web et la création d'expériences numériques immersives. J'aime transformer des idées complexes en lignes de code simples et élégantes.</p>
+            
+            <h3>Mes outils préférés</h3>
+            <ul>
+                <li>HTML5 / CSS3 / JavaScript</li>
+                <li>Git & GitHub pour le versioning</li>
+                <li>Conception d'interfaces responsives</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="work">
+            <h2>Mon Travail & Projets</h2>
+            <p>Voici un aperçu des récents projets sur lesquels j'ai travaillé :</p>
+            
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nom du Projet</th>
+                        <th>Technologies</th>
+                        <th>Rôle</th>
+                        <th>Lien</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Plateforme Éducative</td>
+                        <td>HTML, CSS, PHP</td>
+                        <td>Développeur Backend</td>
+                        <td><a href="#work">Voir les détails</a></td> </tr>
+                    <tr>
+                        <td>E-commerce Local</td>
+                        <td>JavaScript, SQL</td>
+                        <td>Intégrateur SQL</td>
+                        <td><a href="#work">Voir les détails</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="cv">
+            <h2>Mon Curriculum Vitae</h2>
+            <p>Téléchargez ou consultez mon parcours académique et professionnel.</p>
+            
+            <article>
+                <h3>Expériences Marquantes</h3>
+                <ol>
+                    <li>
+                        <strong>Apprenti Développeur</strong> - Gomycode (2026)
+                        <p>Apprentissage intensif des technologies web modernes et gestion de projets de bout en bout.</p>
+                    </li>
+                    <li>
+                        <strong>Créateur de Contenu Audio</strong> (Podcast Tech)
+                        <br>
+                        <audio src="sources/sourate-kawthar.mp3" controls>
+                            Votre navigateur ne supporte pas l'élément audio.
+                        </audio>
+                    </li>
+                </ol>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Me Contacter</h2>
+            <p>Une idée de projet, une opportunité d'alternance ou juste envie de saluer ? Écrivez-moi !</p>
+            
+            <form action="#" method="POST">
+                <div>
+                    <label for="nom">Nom complet :</label>
+                    <input type="text" id="nom" name="nom" required placeholder="Votre nom...">
+                </div>
+                
+                <br>
+                
+                <div>
+                    <label for="email">Adresse Email :</label>
+                    <input type="email" id="email" name="email" required placeholder="nom@exemple.com">
+                </div>
+                
+                <br>
+                
+                <div>
+                    <label for="sujet">Sujet :</label>
+                    <select id="sujet" name="sujet">
+                        <option value="collaboration">Collaboration sur un projet</option>
+                        <option value="recrutement">Opportunité d'emploi / Stage</option>
+                        <option value="autre">Autre demande</option>
+                    </select>
+                </div>
+                
+                <br>
+                
+                <div>
+                    <label for="message">Votre Message :</label>
+                    <br>
+                    <textarea id="message" name="message" rows="5" cols="40" required placeholder="Écrivez votre message ici..."></textarea>
+                </div>
+                
+                <br>
+                
+                <div>
+                    <button type="submit">Envoyer le message</button>
+                    <button type="reset">Réinitialiser</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 - Conçu avec créativité par Mohamed SOW. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
